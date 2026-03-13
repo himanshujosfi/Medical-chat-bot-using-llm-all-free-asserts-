@@ -1,0 +1,9 @@
+Metadata-Version: 2.4
+Name: medical_chat_bot
+Version: 0.1
+Summary: A medical chat bot using Llms 
+Author: himanshu_joshi
+Author-email: hemjoshi395@gmail.com
+Dynamic: author
+Dynamic: author-email
+Dynamic: summary

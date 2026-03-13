@@ -1,0 +1,6 @@
+setup.py
+medical_chat_bot.egg-info/PKG-INFO
+medical_chat_bot.egg-info/SOURCES.txt
+medical_chat_bot.egg-info/dependency_links.txt
+medical_chat_bot.egg-info/top_level.txt
+src/__init__.py
