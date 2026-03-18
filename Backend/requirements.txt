@@ -6,4 +6,7 @@ python-dotenv
 langchain-pinecone
 langchain-openai
 langchain-community
+langchain-text-splitters
+
+
 -e .
